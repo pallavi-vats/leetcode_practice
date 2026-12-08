@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/1929-concatenation-of-array) |
 | [2058-concatenation-of-array](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/2058-concatenation-of-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/2073-time-needed-to-buy-tickets) |
+| [2256-minimum-average-difference](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/2256-minimum-average-difference) |
 ## Two Pointers
 |  |
 | ------- |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/1480-running-sum-of-1d-array) |
+| [2256-minimum-average-difference](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/2256-minimum-average-difference) |
 ## Queue
 |  |
 | ------- |
