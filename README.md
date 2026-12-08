@@ -166,4 +166,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Enumeration
+|  |
+| ------- |
+| [1291-sequential-digits](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/1291-sequential-digits) |
 <!---LeetCode Topics End-->
