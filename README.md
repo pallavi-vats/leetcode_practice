@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/0027-remove-element) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/0027-remove-element) |
@@ -170,4 +172,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1291-sequential-digits](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/1291-sequential-digits) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
