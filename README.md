@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0032-longest-valid-parentheses](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/0032-longest-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/0058-length-of-last-word) |
 | [0242-valid-anagram](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/0344-reverse-string) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/0032-longest-valid-parentheses) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Sorting
 |  |
@@ -139,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/0032-longest-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/0145-binary-tree-postorder-traversal) |
@@ -243,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/pallavi-vats/90_days_coding_challenge/tree/master/0032-longest-valid-parentheses) |
 ## Linked List
 |  |
 | ------- |
